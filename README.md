@@ -1,6 +1,6 @@
 # DeepCore
 
-![DeepCore C++ and CUDA Neural Network Architecture](docs/deepcore-teaser.png)
+![DeepCore C++ and CUDA Neural Network Architecture](docs/deepcore-teaser.gif)
 
 DeepCore is a C++ neural network library that leverages CUDA for accelerated tensor operations. Its user-friendly and intuitive API draws inspiration from Keras's Tensorflow API. DeepCore is built from the ground up, from the fundamental tensor operations that power artificial neural networks. The source code aims to aid in understanding the mathematics behind neural networks, implementing concepts such as forward propagation, backpropagation, gradient descent, Jacobian computation, and the chain rule.
 
